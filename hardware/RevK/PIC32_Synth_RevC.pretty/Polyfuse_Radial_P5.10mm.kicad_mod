@@ -1,0 +1,128 @@
+(footprint "Polyfuse_Radial_P5.10mm"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Radial resettable fuse, 5.10 mm lead pitch; intended for MF-R110 class parts")
+	(property "Reference" "REF**"
+		(at 8.91 0 0)
+		(layer "F.SilkS")
+		(uuid "3c5e4541-e0a6-4abe-8183-5a6b2487f4ca")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(property "Value" "Polyfuse_Radial_P5.10mm"
+		(at 2.55 2.8 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e8d5d0a0-4006-4a66-9452-47cc8a721356")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 412 128 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "2ea3957a-7277-4bfd-9f0c-e38c0b4b559b")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "Bourns radial PTC; 1.1A hold; 5.1mm pitch"
+		(at 412 128 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "c1d710c5-1a54-4118-8766-bfc5530ada02")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "MF-R110"
+		(at 412 128 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d8a24b89-9cba-4ecf-8ccb-083baaf7bfea")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Section" "POWER"
+		(at 412 128 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9ff29954-3ca7-4fc5-b5c2-0752cd5d9c65")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -1.9 -1.5)
+		(end 7 1.5)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "416b492b-2735-46a2-bee7-36e2f09fb9c6")
+	)
+	(fp_rect
+		(start -2.2 -1.8)
+		(end 7.3 1.8)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "1c2e5eaa-6a8c-4654-aa1a-3c5c613719fd")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 2.2 2.2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "5ffcc703-79df-4162-9a02-3d929df01f6e")
+	)
+	(pad "2" thru_hole circle
+		(at 5.1 0)
+		(size 2.2 2.2)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "96f3ec94-1dcb-4493-9f2c-cd1a1284de4a")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/MF_R110_Envelope.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

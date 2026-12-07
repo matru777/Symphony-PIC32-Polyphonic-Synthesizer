@@ -1,0 +1,322 @@
+(footprint "ALPS_RK09K1130C79_10K_Linear"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Exact ALPS RK09K1130C79 / K091C0Z4G mounting drawing: terminal pitch 2.5 mm; tabs 10.6 mm apart, 7 mm ahead of terminal line, 1.8 x 2.1 mm plated slots; shaft envelope included")
+	(property "Reference" "REF**"
+		(at -3.8 0 0)
+		(layer "F.SilkS")
+		(uuid "5a8a6601-dcbf-4327-81c6-4c909a62af15")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(property "Value" "ALPS_RK09K1130C79_10K_Linear"
+		(at 0 -6.05 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1d2579cb-6b72-4644-a6ee-b52f86471bf0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.farnell.com/datasheets/2160634.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "650020cd-b0f0-4366-995f-ba5ec8746adf")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "ALPS RK09K1130C79 10k linear B taper; pins at 2.5mm pitch, mounting tabs 10.6mm apart and 7mm from terminal row"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8b51fdea-71d7-40e3-b7fc-50a80157aa61")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "RK09K1130C79"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "22aff648-f842-41e9-9bf7-fd7792ac3079")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Section" "ADC CONTROLS"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "1e491ece-ab14-47b2-8d9b-55998e0c11ad")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -2.4 -10.6)
+		(end -2.4 -9)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "16454e88-5290-4b6f-9ff9-9cab5f0a69d7")
+	)
+	(fp_line
+		(start -2.4 -10.6)
+		(end 7.4 -10.6)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b35302f2-0294-4056-8185-08dcbfafcc98")
+	)
+	(fp_line
+		(start -2.4 -5)
+		(end -2.4 -3.8)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "17d3c16f-ceac-4715-8153-054a129f7b8c")
+	)
+	(fp_line
+		(start -2.4 -3.8)
+		(end 7.4 -3.8)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bd104cf4-f6ab-47c3-8d19-1ba28de34206")
+	)
+	(fp_line
+		(start 7.4 -10.6)
+		(end 7.4 -9)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "84f62304-3532-4d7b-8c78-568816f80bc7")
+	)
+	(fp_line
+		(start 7.4 -5)
+		(end 7.4 -3.8)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5bf6bc46-f2d7-4133-bb54-29e34fe2ccea")
+	)
+	(fp_line
+		(start -4.5 -12.05)
+		(end -4.5 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "223e588f-5058-48b8-8c4a-6ce10f9836ba")
+	)
+	(fp_line
+		(start -4.5 1.25)
+		(end 9.5 1.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d35470c6-5cd6-4641-98dc-f94caafe6fe0")
+	)
+	(fp_line
+		(start -0.75 -29.05)
+		(end -0.75 -12.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9fa3fe40-25a9-4b5c-b2ed-bc5ece3cc476")
+	)
+	(fp_line
+		(start -0.75 -12.05)
+		(end -4.5 -12.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "822cc5e6-cd9d-4b76-ad12-a68947e4381e")
+	)
+	(fp_line
+		(start 5.75 -29.05)
+		(end -0.75 -29.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "7c006ae8-e4e8-4d69-966e-b0d118edf974")
+	)
+	(fp_line
+		(start 5.75 -12.05)
+		(end 5.75 -29.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "9cce4762-229a-41d5-99b5-3ef464bc9829")
+	)
+	(fp_line
+		(start 9.5 -12.05)
+		(end 5.75 -12.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "88cdf82b-eb90-4ce1-a5ea-d332b1f8286e")
+	)
+	(fp_line
+		(start 9.5 1.25)
+		(end 9.5 -12.05)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a5d36c86-d0dd-4fc5-9dc7-e04cfaaa34eb")
+	)
+	(fp_line
+		(start -0.5 -28.8)
+		(end -0.5 -10.6)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b7d5467c-0b97-4b4d-af1e-3ddbd510055b")
+	)
+	(fp_line
+		(start -0.5 -28.8)
+		(end 5.5 -28.8)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f505de8b-2e1c-4626-bf07-476adc93c880")
+	)
+	(fp_line
+		(start 5.5 -28.8)
+		(end 5.5 -10.6)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "680ea4ce-a3fa-4692-8997-183b97fa616b")
+	)
+	(fp_rect
+		(start -2.4 -10.6)
+		(end 7.4 -3.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "25bcda9b-6766-43ed-9d15-0b50af8fee00")
+	)
+	(fp_rect
+		(start -0.5 -28.8)
+		(end 5.5 -10.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "06600e8c-dc72-4781-a79e-b55cee6b4570")
+	)
+	(pad "1" thru_hole rect
+		(at 0 0)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fff1f6e9-8248-426d-969e-d776ec0491a0")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5 0)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "23ab7043-98a4-45ae-ae96-4b92bee3af5d")
+	)
+	(pad "3" thru_hole circle
+		(at 5 0)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "14632ecb-2d41-4986-b973-581bb6a39fff")
+	)
+	(pad "MP" thru_hole oval
+		(at -2.8 -7)
+		(size 2.9 3.2)
+		(drill oval 1.8 2.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8266438f-1287-4942-b501-4b2534c73b53")
+	)
+	(pad "MP" thru_hole oval
+		(at 7.8 -7)
+		(size 2.9 3.2)
+		(drill oval 1.8 2.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d1d26829-8b76-47f0-aba7-f15b55f98497")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/ALPS_RK09K1130C79_Envelope.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

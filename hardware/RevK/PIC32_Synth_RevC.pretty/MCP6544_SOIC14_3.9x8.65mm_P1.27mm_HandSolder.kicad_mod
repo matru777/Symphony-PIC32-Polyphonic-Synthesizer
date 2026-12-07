@@ -1,0 +1,288 @@
+(footprint "MCP6544_SOIC14_3.9x8.65mm_P1.27mm_HandSolder"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Microchip MCP6544-I/SL narrow SOIC-14, DS20001696L C04-065-SL: 3.9 x 8.65 mm nominal body, 6 mm overall width, 1.27 mm pitch. Hand-solder pads extended outward to 2.0 x 0.6 mm at +/-2.95 mm centers. Pin 1 top left.")
+	(tags "MCP6544 SOIC-14 hand solder")
+	(property "Reference" "REF**"
+		(at 0 -6.4 90)
+		(layer "F.SilkS")
+		(uuid "a4db251e-28e6-4e72-8a66-42b33916834b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(property "Value" "MCP6544_SOIC14_3.9x8.65mm_P1.27mm_HandSolder"
+		(at 3.81 17.57 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a502225b-f153-45ce-85b6-585085641674")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0ec886f6-c56f-4a55-b82b-193738774224")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "3555214d-4d04-4cb7-a229-aec141d1677f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "MCP6544-I/SL"
+		(at 0 0 90)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f5aa235e-9697-4234-a109-42e260999dd3")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -4 -4.5)
+		(end -2.05 -4.5)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c9d9ef07-66ca-4f77-9451-cfcca823a01e")
+	)
+	(fp_line
+		(start -1.8 -4.5)
+		(end -1.8 4.5)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "be440f91-d3e2-468b-876b-dc1bd11cdfec")
+	)
+	(fp_line
+		(start -1.8 -4.5)
+		(end 1.8 -4.5)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "fc1aa3d2-6da6-45a8-bb92-dfc80a7b0bd4")
+	)
+	(fp_line
+		(start -1.8 4.5)
+		(end 1.8 4.5)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "dc908ce7-1604-44b4-bd13-04615ab7fe2e")
+	)
+	(fp_line
+		(start 1.8 -4.5)
+		(end 1.8 4.5)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2fbf320e-7411-4a7d-90e0-c5bb8f9eee44")
+	)
+	(fp_rect
+		(start -4.2 -4.7)
+		(end 4.2 4.7)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "f71dbdc6-36b2-4264-b799-20504f0c98ae")
+	)
+	(fp_line
+		(start -1.95 -3.325)
+		(end -0.95 -4.325)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2479f15e-1d32-43d0-8ced-0318d8188534")
+	)
+	(fp_line
+		(start -1.95 4.325)
+		(end -1.95 -3.325)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f0941426-1069-481d-b2bf-dcf1df31909e")
+	)
+	(fp_line
+		(start -0.95 -4.325)
+		(end 1.95 -4.325)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "91a47922-fe12-4174-b9cb-93d5c834ab1f")
+	)
+	(fp_line
+		(start 1.95 -4.325)
+		(end 1.95 4.325)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "59073527-5953-47ea-be36-55ca9bd414c9")
+	)
+	(fp_line
+		(start 1.95 4.325)
+		(end -1.95 4.325)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "b05c2488-eead-4eed-8f49-5bf98efeb608")
+	)
+	(pad "1" smd roundrect
+		(at -2.95 -3.81)
+		(size 2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "1108d8d5-b2bb-4db2-b711-b830e4471d7d")
+	)
+	(pad "2" smd roundrect
+		(at -2.95 -2.54)
+		(size 2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "9524f533-0206-4f36-837b-9597d3bd6cd4")
+	)
+	(pad "3" smd roundrect
+		(at -2.95 -1.27)
+		(size 2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "aea80094-891c-4750-aa02-d5c1f1c1518a")
+	)
+	(pad "4" smd roundrect
+		(at -2.95 0)
+		(size 2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "21c4561b-1bc9-4720-9755-4366d5b6f26d")
+	)
+	(pad "5" smd roundrect
+		(at -2.95 1.27)
+		(size 2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "8b6c35a7-24ac-4ebe-a0fa-c532391add00")
+	)
+	(pad "6" smd roundrect
+		(at -2.95 2.54)
+		(size 2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "64f4d2ec-32f1-4525-a212-a6806afb4181")
+	)
+	(pad "7" smd roundrect
+		(at -2.95 3.81)
+		(size 2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "1dd4cf16-cbdb-4fc3-bb64-45e23c749c45")
+	)
+	(pad "8" smd roundrect
+		(at 2.95 3.81)
+		(size 2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "c387de8e-9226-408a-b7fc-038ecd8dba89")
+	)
+	(pad "9" smd roundrect
+		(at 2.95 2.54)
+		(size 2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "75f02292-8e97-4d60-9ac8-211024534217")
+	)
+	(pad "10" smd roundrect
+		(at 2.95 1.27)
+		(size 2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "961c5e78-d2f3-48b0-931f-d376c05471a3")
+	)
+	(pad "11" smd roundrect
+		(at 2.95 0)
+		(size 2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "26080a59-11c8-4d2a-8e26-3b40ad9792bf")
+	)
+	(pad "12" smd roundrect
+		(at 2.95 -1.27)
+		(size 2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "3148bb41-8541-4ed8-ade4-a4508804ac9a")
+	)
+	(pad "13" smd roundrect
+		(at 2.95 -2.54)
+		(size 2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "319a3fb9-67fe-4fe4-a608-9a5c83393cb5")
+	)
+	(pad "14" smd roundrect
+		(at 2.95 -3.81)
+		(size 2 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.2)
+		(uuid "e1869436-795c-45ac-a29f-ff4a3b31ab1f")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/SOIC-14_3.9x8.7mm_P1.27mm.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

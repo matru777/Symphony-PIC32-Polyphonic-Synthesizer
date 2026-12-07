@@ -1,0 +1,284 @@
+(footprint "Crystal_HC49-U_Vertical"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Crystal THT HC-49/U http://5hertz.com/pdfs/04404_D.pdf")
+	(tags "THT crystalHC-49/U")
+	(property "Reference" "REF**"
+		(at -5.11 0 0)
+		(layer "F.SilkS")
+		(uuid "e2365519-8fbb-4fc9-9363-96096013209a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.16)
+			)
+		)
+	)
+	(property "Value" "Crystal_HC49-U_Vertical"
+		(at 2.44 3.525 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "cc4b0781-2dfc-4a08-848d-943e0872c7b1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" "https://www.farnell.com/datasheets/3764756.pdf"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "754eb7d0-65c6-46f0-bc76-5c1c1caf276d")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" "8MHz fundamental crystal; CL20pF; HC49US; 4.88mm pitch"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "86a0464f-ef7b-4822-9c5e-6aa30ee2606c")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "MPN" "ECS-80-20-4X"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "27cbe699-1d7a-401b-9e35-568d849597e8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Section" "CLOCK"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d7dfbf73-0610-4bd0-8d0d-bf19eb8eda37")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -0.685 -2.525)
+		(end 5.565 -2.525)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "82de40f7-680f-47cb-92c0-b011b2e6d53e")
+	)
+	(fp_line
+		(start -0.685 2.525)
+		(end 5.565 2.525)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3dbce4d5-d0b0-4c2d-b747-21fef6dd961e")
+	)
+	(fp_arc
+		(start -0.685 2.525)
+		(mid -3.21 0)
+		(end -0.685 -2.525)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "38beb91b-b30c-4c2b-8fc7-4f9e792084c3")
+	)
+	(fp_arc
+		(start 5.565 -2.525)
+		(mid 8.09 0)
+		(end 5.565 2.525)
+		(stroke
+			(width 0.16)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "2bf4462a-6d09-464a-bbde-e12f763b33d9")
+	)
+	(fp_line
+		(start -3.5 -2.8)
+		(end -3.5 2.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "eca3d818-c19a-4dfc-b0d8-a7f5c56bd578")
+	)
+	(fp_line
+		(start -3.5 2.8)
+		(end 8.4 2.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "174c03fc-9ba8-498d-8d9f-7b6c87b6c76d")
+	)
+	(fp_line
+		(start 8.4 -2.8)
+		(end -3.5 -2.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "448c8b3c-3f16-4c06-a826-12f7135c1f51")
+	)
+	(fp_line
+		(start 8.4 2.8)
+		(end 8.4 -2.8)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b560f435-e375-44d7-abce-bd79f780e67a")
+	)
+	(fp_line
+		(start -0.685 -2.325)
+		(end 5.565 -2.325)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "8f8592c7-c70e-4461-8953-3db36e98ad9a")
+	)
+	(fp_line
+		(start -0.685 2.325)
+		(end 5.565 2.325)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "11edbf9e-e1ad-4405-bb13-5551e5d2bd3e")
+	)
+	(fp_line
+		(start -0.56 -2)
+		(end 5.44 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "81b7b992-0d82-4d14-9510-cfbfb4118d06")
+	)
+	(fp_line
+		(start -0.56 2)
+		(end 5.44 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "bea97a0a-5983-401c-a584-3176a4896d1c")
+	)
+	(fp_arc
+		(start -0.685 2.325)
+		(mid -3.01 0)
+		(end -0.685 -2.325)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "46ee7241-1374-44f9-9848-82dd69d679a0")
+	)
+	(fp_arc
+		(start -0.56 2)
+		(mid -2.56 0)
+		(end -0.56 -2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f3213b2d-8b2f-4c71-b4f7-b4b8e3ebdfb7")
+	)
+	(fp_arc
+		(start 5.44 -2)
+		(mid 7.44 0)
+		(end 5.44 2)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ed7639ad-9ec7-4104-a67a-94f9593b28be")
+	)
+	(fp_arc
+		(start 5.565 -2.325)
+		(mid 7.89 0)
+		(end 5.565 2.325)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "213bb65f-43bd-48cc-91f2-81c5cefdfd31")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 2.44 0 0)
+		(layer "F.Fab")
+		(uuid "b2efefb8-58e3-4d5c-81f5-fe5d8503df81")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 0)
+		(size 1.5 1.5)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1ef03f7d-f5f7-441f-9cc4-75b0cba4768b")
+	)
+	(pad "2" thru_hole circle
+		(at 4.88 0)
+		(size 1.5 1.5)
+		(drill 0.8)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "b7043077-0899-47cf-aeb4-d43b42dbe26f")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/models/Crystal_HC49-U_Vertical.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

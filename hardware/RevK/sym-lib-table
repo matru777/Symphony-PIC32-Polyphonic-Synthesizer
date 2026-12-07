@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "PIC32_Synth_Local")(type "KiCad")(uri "${KIPRJMOD}/PIC32_Synth_Local.kicad_sym")(options "")(descr "Recovered Rev K embedded symbols"))
+)
